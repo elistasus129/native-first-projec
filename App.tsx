@@ -21,6 +21,7 @@ export default function App() {
 
       <Button title='Click me' color={"#007aff"} />
       <Button title='Click me' color={"#007aff"} />
+      <Button title='Click me' color={"#007aff"} />
 
     <TouchableOpacity style={{backgroundColor:"#007aff",padding:10,borderRadius:5}}
     >
